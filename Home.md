@@ -4,6 +4,19 @@
 
 REST API형 서버로 대용량 트래픽에도 견고한 애플리케이션을 만드는데 목적을 두고 개발 중입니다.
 
+## Commit Convention
+
+- Feat: 새로운 기능 추가, 기존의 기능을 수정
+- Fix: 기능에 대한 버그 수정
+- Build: 빌드 관련 수정
+- Chore: 패키지 매니저 수정 (pom.xml, gitignore 등)
+- Ci: CI 관련 설정 수정
+- Docs: 문서, 주석 수정
+- Style: 코드 스타일, formatting 수정
+- Refactor: 기능 변화가 아닌 코드 리팩터링
+- Test: 테스크 코드 추가
+- release: 버전 릴리즈
+
 ## View
 
 ProtoType
